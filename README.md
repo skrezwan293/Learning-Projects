@@ -1,7 +1,21 @@
-# Learning-Projects
+# ✨ Learning Projects
 
-This repository contains small projects I made while learning programming.
-I use it to practice Python, C, and Java.
+Welcome to my coding practice repository! 👋
 
-These projects help me understand coding and improve my skills.
-I will add more projects as I learn new things.
+I am learning programming by making small projects and trying new ideas.
+
+### 💻 What I Practice
+
+- 🐍 Python
+- ⚙️ C
+- ☕ Java
+
+### 🚀 My Learning Journey
+
+This repository is a place to practice coding, learn from mistakes, and improve step by step.
+
+I will keep adding new projects as I learn more.
+
+---
+
+⭐ Thanks for visiting!
