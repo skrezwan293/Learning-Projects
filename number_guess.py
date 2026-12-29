@@ -12,7 +12,7 @@ banner = pyfiglet.figlet_format("Number Guessing")
 print(colored(banner,"yellow"))
 n = rd.randint(1,100)
 a = 10
-print(colored("Guess between 0 to 100","green"))
+print(colored("Guess between 1 to 100","green"))
 def resultwin():
     console.print(
                 Panel(
@@ -40,7 +40,7 @@ def resultloss(x):
                 )
             )
 
-while a!=0:
+while a > 0:
     if a!=1:
         print(colored(f"{a} Try left","magenta"))
         try:
@@ -52,12 +52,16 @@ while a!=0:
         if guess == n:
             resultwin()
             break
-        elif guess > n:
+        elif guess > n and 1 <= guess <= 100:
             print(colored("To High. Try Low Please","yellow"))
-        elif guess < n:
+        elif guess < n and 1 <= guess <= 100:
             print(colored("Tow Low. Try High Please","yellow"))
+        elif guess == 7777:
+            a=a+2
+            print(colored("Cheat Activate 💀","magenta"))
         else:
-            print("Wrong input")
+            print(colored("Invalid range! Guess between 1 and 100.","red"))
+            a=a+1
     elif a==1:
         print(colored("This is your last chance","red"))
         try:
@@ -69,12 +73,17 @@ while a!=0:
         if guess == n:
             resultwin()
             break
-        elif guess > n:
+        elif guess > n and 1 <= guess <= 100:
             print(colored("To High.","yellow"))
             resultloss(n)
-        elif guess < n:
+        elif guess < n and 1 <= guess <= 100:
             print(colored("Tow Low.","yellow"))
             resultloss(n)
+        elif guess == 7777:
+            a=a+2
+            print(colored("Cheat Activate 💀","magenta"))
         else:
-            print("Wrong input")
+            print(colored("Invalid range! Guess between 1 and 100.","red"))
+            a=a+1
     a=a-1
+    print(colored("------------------------------------------------------------","yellow"))
