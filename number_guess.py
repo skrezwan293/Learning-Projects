@@ -12,6 +12,7 @@ banner = pyfiglet.figlet_format("Number Guessing")
 print(colored(banner,"yellow"))
 n = rd.randint(1,100)
 a = 10
+print(colored("Guess between 0 to 100","green"))
 def resultwin():
     console.print(
                 Panel(
@@ -52,9 +53,9 @@ while a!=0:
             resultwin()
             break
         elif guess > n:
-            print(colored("To High. Try again","yellow"))
+            print(colored("To High. Try Low Please","yellow"))
         elif guess < n:
-            print(colored("Tow Low. Try again","yellow"))
+            print(colored("Tow Low. Try High Please","yellow"))
         else:
             print("Wrong input")
     elif a==1:
